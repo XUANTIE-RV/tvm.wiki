@@ -1,0 +1,1 @@
+HHB is already installed in the /tools directory of Docker by default. After you enter Docker, you can run the hhb --version command to check the installation.
